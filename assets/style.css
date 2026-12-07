@@ -64,6 +64,6 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); box-sha
 .sns-icon .icon { border-radius: 50%; }
 .icon svg { width: 55%; height: 55%; }
 .icon-text { font-weight: 800; font-size: 1.15rem; font-family: system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) { .icon[style*="#000000"], .icon[style*="#181717"] { background: #fff; color: #000; } }
+@media (prefers-color-scheme: dark) { .icon[style*="#000000"] { background: #fff; color: #000; } }
 
 footer { padding: 48px 0 40px; text-align: center; color: var(--muted); font-size: .85rem; }

@@ -25,7 +25,6 @@ window.SITE_CONFIG = {
       description: "つくったもの・プロトタイプ",
       links: [
         { service: "protopedia", label: "ProtoPedia", url: "https://protopedia.net/prototyper/maepu" },
-        { service: "github", label: "GitHub", url: "https://github.com/maepu-space" },
       ],
     },
     {
