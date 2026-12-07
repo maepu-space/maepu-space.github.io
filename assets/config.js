@@ -6,7 +6,7 @@ window.SITE_CONFIG = {
   name: "maepu",
   kana: "まえぷ",
   tagline: "技術記事・つくったもの・考えていることを、ここにまとめています。",
-  avatar: "", // 例: "assets/avatar.png"（空ならイニシャルを表示）
+  avatar: "assets/avatar.jpg", // 空ならイニシャルを表示
 
   categories: [
     {
